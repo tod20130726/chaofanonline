@@ -1,0 +1,5 @@
+{
+  "name": "GameStats Pro",
+  "description": "A high-performance mobile dashboard for tracking game scores, player rankings, and historical performance with real-time balance checks.",
+  "requestFramePermissions": []
+}
